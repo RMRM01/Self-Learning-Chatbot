@@ -1,0 +1,62 @@
+```json
+{
+  "nlu": {
+    "intents": [
+      {
+        "name": "ask_lead_time",
+        "examples": [
+          "What is the lead time?",
+          "How long does production and delivery take?",
+          "What's the lead time for production?",
+          "How long will it take to get my order?",
+          "What is the delivery time?",
+          "Lead time?",
+          "How long is the lead time?",
+          "Production and delivery time?",
+          "whats the lead time?",
+          "how long will this take?",
+          "how much time for delivery?",
+          "what's the production time?",
+          "can you tell me the lead time?",
+          "delivery time please"
+        ]
+      }
+    ]
+  },
+  "domain": {
+    "responses": {
+      "utter_ask_lead_time": [
+        {
+          "text": "Lead time depends on the size of your order and our current production schedule.  Could you please provide more details about your order?"
+        }
+      ]
+    }
+  },
+  "stories": [
+    {
+      "story": "Ask about lead time and provide order details",
+      "steps": [
+        {
+          "intent": "ask_lead_time"
+        },
+        {
+          "action": "utter_ask_lead_time"
+        }
+      ]
+    }
+  ],
+  "rules": [
+    {
+      "rule": "rule_ask_lead_time",
+      "steps": [
+        {
+          "intent": "ask_lead_time"
+        },
+        {
+          "action": "utter_ask_lead_time"
+        }
+      ]
+    }
+  ]
+}
+```

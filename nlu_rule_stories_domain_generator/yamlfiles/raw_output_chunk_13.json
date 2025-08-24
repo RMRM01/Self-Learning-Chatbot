@@ -1,0 +1,55 @@
+```json
+{
+  "nlu": {
+    "intents": [
+      {
+        "name": "ask_product_quality",
+        "examples": [
+          "How do you guarantee product quality?",
+          "What are your quality control standards?",
+          "How do you ensure product quality?",
+          "What steps do you take to ensure quality?",
+          "Your quality control process?",
+          "How is product quality managed?",
+          "Do you have any quality certifications?",
+          "What certifications do you have?",
+          "Are your products audited?",
+          "How do you meet customer specifications?",
+          "What's your quality assurance process?",
+          "Tell me about your quality checks.",
+          "What about quality control?",
+          "Explain your quality control measures",
+          "How do u ensure product quality?"
+        ]
+      }
+    ]
+  },
+  "domain": {
+    "responses": {
+      "utter_ask_product_quality": [
+        {
+          "text": "We implement rigorous quality control standards including inspection at multiple stages, certifications, and third-party audits to ensure products meet customer specifications."
+        }
+      ]
+    }
+  },
+  "stories": [
+    {
+      "story": "Story about product quality",
+      "steps": [
+        {"intent": "ask_product_quality"},
+        {"action": "utter_ask_product_quality"}
+      ]
+    }
+  ],
+  "rules": [
+    {
+      "rule": "Rule for product quality inquiry",
+      "steps": [
+        {"intent": "ask_product_quality"},
+        {"action": "utter_ask_product_quality"}
+      ]
+    }
+  ]
+}
+```

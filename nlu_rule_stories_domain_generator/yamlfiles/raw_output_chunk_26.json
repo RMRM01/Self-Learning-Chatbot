@@ -1,0 +1,118 @@
+```json
+{
+  "nlu": {
+    "intents": [
+      {
+        "name": "ask_scalability",
+        "examples": [
+          "Are IPTSP services scalable?",
+          "Can IPTSP services handle growth?",
+          "Do IPTSP services scale well?",
+          "How scalable are IPTSP services?",
+          "What is the scalability of IPTSP services?",
+          "Can I scale my IPTSP service as my business grows?"
+        ]
+      },
+      {
+        "name": "ask_flexibility",
+        "examples": [
+          "Are IPTSP services flexible?",
+          "How flexible are IPTSP services?",
+          "What is the flexibility of IPTSP services?",
+          "Can I customize my IPTSP service?",
+          "Do IPTSP services offer customization options?",
+          "Are IPTSP services adaptable to changing needs?"
+        ]
+      },
+      {
+        "name": "ask_multi_location",
+        "examples": [
+          "Can IPTSP services support multiple locations?",
+          "Do IPTSP services work across multiple sites?",
+          "Are IPTSP services suitable for multi-location businesses?",
+          "Is IPTSP suitable for businesses with multiple offices?",
+          "Can I use IPTSP in different locations?",
+          "How does IPTSP handle multi-location businesses?"
+        ]
+      },
+      {
+        "name": "ask_multiple_extensions",
+        "examples": [
+          "Can IPTSP handle multiple phone extensions?",
+          "Do IPTSP services support many extensions?",
+          "How many extensions can IPTSP support?",
+          "Is IPTSP good for businesses needing lots of extensions?",
+          "What is the maximum number of extensions supported by IPTSP?",
+          "Can I add more extensions to my IPTSP service?"
+        ]
+      }
+    ]
+  },
+  "domain": {
+    "responses": {
+      "utter_ask_scalability": [
+        {"text": "Yes, IPTSP services are flexible and scalable, designed to accommodate the growth of your business."}
+      ],
+      "utter_ask_flexibility": [
+        {"text": "Yes, IPTSP services are designed with flexibility in mind, allowing for customization and adaptation to your business needs."}
+      ],
+      "utter_ask_multi_location": [
+        {"text": "Yes, IPTSP services are ideal for businesses with multiple locations, providing seamless communication across all sites."}
+      ],
+      "utter_ask_multiple_extensions": [
+        {"text": "Yes, IPTSP services support multiple extensions, making them suitable for businesses that require many phone lines."}
+      ]
+    }
+  },
+  "stories": [
+    {
+      "story": "Scale and flexibility inquiry",
+      "steps": [
+        {"intent": "ask_scalability"},
+        {"action": "utter_ask_scalability"},
+        {"intent": "ask_flexibility"},
+        {"action": "utter_ask_flexibility"}
+      ]
+    },
+    {
+      "story": "Multi-location and extension needs",
+      "steps": [
+        {"intent": "ask_multi_location"},
+        {"action": "utter_ask_multi_location"},
+        {"intent": "ask_multiple_extensions"},
+        {"action": "utter_ask_multiple_extensions"}
+      ]
+    }
+  ],
+  "rules": [
+    {
+      "rule": "rule_ask_scalability",
+      "steps": [
+        {"intent": "ask_scalability"},
+        {"action": "utter_ask_scalability"}
+      ]
+    },
+    {
+      "rule": "rule_ask_flexibility",
+      "steps": [
+        {"intent": "ask_flexibility"},
+        {"action": "utter_ask_flexibility"}
+      ]
+    },
+    {
+      "rule": "rule_ask_multi_location",
+      "steps": [
+        {"intent": "ask_multi_location"},
+        {"action": "utter_ask_multi_location"}
+      ]
+    },
+    {
+      "rule": "rule_ask_multiple_extensions",
+      "steps": [
+        {"intent": "ask_multiple_extensions"},
+        {"action": "utter_ask_multiple_extensions"}
+      ]
+    }
+  ]
+}
+```

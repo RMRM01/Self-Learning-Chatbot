@@ -1,0 +1,55 @@
+```json
+{
+  "nlu": {
+    "intents": [
+      {
+        "name": "ask_firewall_security",
+        "examples": [
+          "What firewall and security services do you offer?",
+          "Tell me about your firewall security.",
+          "What security measures do you have in place?",
+          "How do you protect business networks?",
+          "Explain your advanced firewall and security services.",
+          "Can you describe your security services?",
+          "What's your approach to network security?"
+        ]
+      }
+    ]
+  },
+  "domain": {
+    "responses": {
+      "utter_ask_firewall_security": [
+        {
+          "text": "We offer advanced firewall and security services designed to protect business networks from external threats.  This includes a range of features and technologies to ensure robust network security."
+        }
+      ]
+    }
+  },
+  "stories": [
+    {
+      "story": "user asks about firewall security",
+      "steps": [
+        {
+          "intent": "ask_firewall_security"
+        },
+        {
+          "action": "utter_ask_firewall_security"
+        }
+      ]
+    }
+  ],
+  "rules": [
+    {
+      "rule": "rule for firewall security question",
+      "steps": [
+        {
+          "intent": "ask_firewall_security"
+        },
+        {
+          "action": "utter_ask_firewall_security"
+        }
+      ]
+    }
+  ]
+}
+```

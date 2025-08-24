@@ -1,0 +1,60 @@
+```json
+{
+  "nlu": {
+    "intents": [
+      {
+        "name": "ask_reason_integration",
+        "examples": [
+          "Why were the armed forces' educational institutes integrated?",
+          "What's the reason behind integrating the armed forces training institutes?",
+          "Why did they decide to combine the military's educational programs?",
+          "The reason for merging the armed forces' training institutes?",
+          "Can you explain the need for integrating military educational institutes?",
+          "What was the purpose of integrating the armed forces' training institutions?",
+          "Why integrate the military's educational and training institutes?",
+          "Why bring the armed forces' educational institutes under one authority?",
+          "What was the goal of the integration of armed forces training?",
+          "Reason for the unification of military educational institutes?",
+          "Tell me about the integration of armed forces training institutes.",
+          "Explain the integration of military education and training."
+        ]
+      }
+    ]
+  },
+  "domain": {
+    "responses": {
+      "utter_ask_reason_integration": [
+        {
+          "text": "The armed forces' educational and training institutes were integrated to bring them under a single umbrella or authority for better expansion and coordination."
+        }
+      ]
+    }
+  },
+  "stories": [
+    {
+      "story": "Integration Reason Inquiry",
+      "steps": [
+        {
+          "intent": "ask_reason_integration"
+        },
+        {
+          "action": "utter_ask_reason_integration"
+        }
+      ]
+    }
+  ],
+  "rules": [
+    {
+      "rule": "rule_ask_reason_integration",
+      "steps": [
+        {
+          "intent": "ask_reason_integration"
+        },
+        {
+          "action": "utter_ask_reason_integration"
+        }
+      ]
+    }
+  ]
+}
+```

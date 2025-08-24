@@ -1,0 +1,54 @@
+```json
+{
+  "nlu": {
+    "intents": [
+      {
+        "name": "ask_cloud_services",
+        "examples": [
+          "What cloud services do you offer?",
+          "Tell me about your cloud solutions.",
+          "What are your cloud offerings?",
+          "I'm interested in your cloud services.  What do you provide?",
+          "Can you explain your cloud options?",
+          "Do you have cloud storage?"
+        ]
+      }
+    ]
+  },
+  "domain": {
+    "responses": {
+      "utter_ask_cloud_services": [
+        {
+          "text": "We offer a range of cloud services, including cloud storage and other cloud-based solutions.  Please let me know if you have more specific requirements."
+        }
+      ]
+    }
+  },
+  "stories": [
+    {
+      "story": "user_asks_about_cloud_services",
+      "steps": [
+        {
+          "intent": "ask_cloud_services"
+        },
+        {
+          "action": "utter_ask_cloud_services"
+        }
+      ]
+    }
+  ],
+  "rules": [
+    {
+      "rule": "rule_ask_cloud_services",
+      "steps": [
+        {
+          "intent": "ask_cloud_services"
+        },
+        {
+          "action": "utter_ask_cloud_services"
+        }
+      ]
+    }
+  ]
+}
+```

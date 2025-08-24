@@ -1,0 +1,54 @@
+```json
+{
+  "nlu": {
+    "intents": [
+      {
+        "name": "ask_meaning_3",
+        "examples": [
+          "What does number 3 mean?",
+          "Can you explain the significance of 3?",
+          "Tell me about the number 3.",
+          "What's special about the number 3?",
+          "Explain the number 3.",
+          "The meaning of 3?"
+        ]
+      }
+    ]
+  },
+  "domain": {
+    "responses": {
+      "utter_ask_meaning_3": [
+        {
+          "text": "I'm sorry, but I don't have any information about the meaning or significance of the number 3 in this context.  Please provide more context or a different query."
+        }
+      ]
+    }
+  },
+  "stories": [
+    {
+      "story": "story_ask_meaning_3",
+      "steps": [
+        {
+          "intent": "ask_meaning_3"
+        },
+        {
+          "action": "utter_ask_meaning_3"
+        }
+      ]
+    }
+  ],
+  "rules": [
+    {
+      "rule": "rule_ask_meaning_3",
+      "steps": [
+        {
+          "intent": "ask_meaning_3"
+        },
+        {
+          "action": "utter_ask_meaning_3"
+        }
+      ]
+    }
+  ]
+}
+```

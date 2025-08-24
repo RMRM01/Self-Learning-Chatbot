@@ -1,0 +1,62 @@
+```json
+{
+  "nlu": {
+    "intents": [
+      {
+        "name": "ask_location",
+        "examples": [
+          "Where is your company located?",
+          "What is your company's address?",
+          "Where are you based?",
+          "Where are your offices?",
+          "Where's your headquarters?",
+          "Your location please?",
+          "Can you tell me your address?",
+          "I need your company's address",
+          "Where is the company located?",
+          "location of the company?",
+          "where ur located?",
+          "where r u located?",
+          "tell me ur location",
+          "company address?"
+        ]
+      }
+    ]
+  },
+  "domain": {
+    "responses": {
+      "utter_ask_location": [
+        {
+          "text": "Our registered headquarters and manufacturing facilities are located in [Location]. Supplier details and factory addresses are available on product pages or upon request."
+        }
+      ]
+    }
+  },
+  "stories": [
+    {
+      "story": "Ask about company location",
+      "steps": [
+        {
+          "intent": "ask_location"
+        },
+        {
+          "action": "utter_ask_location"
+        }
+      ]
+    }
+  ],
+  "rules": [
+    {
+      "rule": "rule_ask_location",
+      "steps": [
+        {
+          "intent": "ask_location"
+        },
+        {
+          "action": "utter_ask_location"
+        }
+      ]
+    }
+  ]
+}
+```

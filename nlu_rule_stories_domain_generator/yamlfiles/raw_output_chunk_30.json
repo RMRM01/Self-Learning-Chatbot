@@ -1,0 +1,136 @@
+```json
+{
+  "nlu": {
+    "intents": [
+      {
+        "name": "ask_sip_trunking",
+        "examples": [
+          "What is SIP trunking?",
+          "Tell me about SIP trunking.",
+          "Explain SIP trunking.",
+          "What are the benefits of SIP trunking?",
+          "How does SIP trunking work?",
+          "What is SIP trunking used for?"
+        ]
+      },
+      {
+        "name": "ask_hosted_pbx",
+        "examples": [
+          "What is a hosted PBX?",
+          "Tell me about hosted PBX systems.",
+          "Explain hosted PBX.",
+          "What are the advantages of hosted PBX?",
+          "How does a hosted PBX work?",
+          "What is a cloud-based business phone system?"
+        ]
+      },
+      {
+        "name": "ask_voip_gateway",
+        "examples": [
+          "What is a VoIP gateway?",
+          "Tell me about VoIP gateways.",
+          "Explain VoIP gateways.",
+          "What are the benefits of using a VoIP gateway?",
+          "How does a VoIP gateway work?",
+          "What is a VoIP gateway used for?"
+        ]
+      },
+      {
+        "name": "ask_call_management",
+        "examples": [
+          "What call management solutions do you offer?",
+          "Tell me about your call management features.",
+          "What features are included in your call management?",
+          "What is included in your call management solutions?",
+          "Do you offer call forwarding?",
+          "Do you have voicemail?"
+        ]
+      }
+    ]
+  },
+  "domain": {
+    "responses": {
+      "utter_ask_sip_trunking": [
+        {
+          "text": "SIP trunking connects your PBX system to the internet, allowing you to scale voice services without traditional phone lines.  It's ideal for businesses needing flexible and scalable voice communication."
+        }
+      ],
+      "utter_ask_hosted_pbx": [
+        {
+          "text": "A hosted PBX is a cloud-based phone system. It eliminates the need for on-site hardware, simplifying management and reducing costs.  It's a cost-effective and flexible solution for businesses."
+        }
+      ],
+      "utter_ask_voip_gateway": [
+        {
+          "text": "A VoIP gateway is an on-premise solution that connects traditional phone lines to VoIP systems. This allows businesses to integrate legacy phone systems with modern VoIP technology."
+        }
+      ],
+      "utter_ask_call_management": [
+        {
+          "text": "Our call management solutions include features like call forwarding, voicemail, call conferencing, and automatic call distribution to help you manage calls effectively."
+        }
+      ]
+    }
+  },
+  "stories": [
+    {
+      "story": "user asks about SIP trunking",
+      "steps": [
+        {"intent": "ask_sip_trunking"},
+        {"action": "utter_ask_sip_trunking"}
+      ]
+    },
+    {
+      "story": "user asks about hosted PBX",
+      "steps": [
+        {"intent": "ask_hosted_pbx"},
+        {"action": "utter_ask_hosted_pbx"}
+      ]
+    },
+    {
+      "story": "user asks about VoIP gateway",
+      "steps": [
+        {"intent": "ask_voip_gateway"},
+        {"action": "utter_ask_voip_gateway"}
+      ]
+    },
+    {
+      "story": "user asks about call management",
+      "steps": [
+        {"intent": "ask_call_management"},
+        {"action": "utter_ask_call_management"}
+      ]
+    }
+  ],
+  "rules": [
+    {
+      "rule": "rule for asking about SIP trunking",
+      "steps": [
+        {"intent": "ask_sip_trunking"},
+        {"action": "utter_ask_sip_trunking"}
+      ]
+    },
+    {
+      "rule": "rule for asking about hosted PBX",
+      "steps": [
+        {"intent": "ask_hosted_pbx"},
+        {"action": "utter_ask_hosted_pbx"}
+      ]
+    },
+    {
+      "rule": "rule for asking about VoIP gateway",
+      "steps": [
+        {"intent": "ask_voip_gateway"},
+        {"action": "utter_ask_voip_gateway"}
+      ]
+    },
+    {
+      "rule": "rule for asking about call management",
+      "steps": [
+        {"intent": "ask_call_management"},
+        {"action": "utter_ask_call_management"}
+      ]
+    }
+  ]
+}
+```

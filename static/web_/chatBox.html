@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>NetBot Pro - AI Assistant</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+<!-- external style sheet -->
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="chatbot.png">
+</head>
+<body>
+  <!-- Auth Modal -->
+  <div id="auth-modal" class="modal">
+    <div class="modal-content">
+      <span class="close-modal" role="button" tabindex="0" aria-label="Close authentication modal">&times;</span>
+      <div id="auth-forms">
+        <!-- Login Form -->
+        <div id="login-form" class="auth-form active">
+          <h2>Login</h2>
+          <form id="login-form-element" novalidate>
+            <div class="form-group">
+              <label for="login-username">Username</label>
+              <input type="text" id="login-username" name="login-username" required autocomplete="username" />
+            </div>
+            <div class="form-group">
+              <label for="login-password">Password</label>
+              <input type="password" id="login-password" name="login-password" required autocomplete="current-password" />
+            </div>
+            <button type="submit" class="auth-btn">Login</button>
+          </form>
+          <p class="auth-switch">Don't have an account? <a href="#" id="switch-to-register">Register</a></p>
+        </div>
+
+        <!-- Register Form -->
+        <div id="register-form" class="auth-form">
+          <h2>Register</h2>
+          <form id="register-form-element" novalidate>
+            <div class="form-group">
+              <label for="register-username">Username</label>
+              <input type="text" id="register-username" name="register-username" required autocomplete="username" />
+            </div>
+            <div class="form-group">
+              <label for="register-email">Email</label>
+              <input type="email" id="register-email" name="register-email" required autocomplete="email" />
+            </div>
+            <div class="form-group">
+              <label for="register-password">Password</label>
+              <input type="password" id="register-password" name="register-password" required autocomplete="new-password" />
+            </div>
+            <button type="submit" class="auth-btn">Register</button>
+          </form>
+          <p class="auth-switch">Already have an account? <a href="#" id="switch-to-login">Login</a></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main App Container -->
+  <div class="container" id="app-container" style="display: none;">
+    <header>
+      <div class="user-info" aria-live="polite" aria-atomic="true">
+        <span id="welcome-message"></span>
+        <button id="logout-btn" class="logout-btn" aria-label="Logout from the application">Logout</button>
+      </div>
+      <h1>NetBot Pro</h1>
+      <p class="subtitle">Your professional AI networking assistant</p>
+    </header>
+
+    <div class="chat-container">
+      <div class="chat-header">
+        <i class="fas fa-robot" aria-hidden="true"></i>
+        <span>NetBot Assistant</span>
+      </div>
+
+      <div class="chat-box" id="chat-box" tabindex="0" aria-live="polite" aria-relevant="additions">
+        <div class="message bot-message">
+          Hello! I'm NetBot Pro, your AI networking assistant. Please login to start chatting.
+          <span class="message-time">NetBot • Just now</span>
+        </div>
+      </div>
+
+      <div class="chat-controls">
+        <form id="chat-form" aria-label="Chat input form">
+          <input type="text" id="user-input" placeholder="Type your networking question..." autocomplete="off" disabled aria-disabled="true" aria-label="Enter message" />
+          <button type="submit" id="send-btn" disabled aria-disabled="true" aria-label="Send message">
+            <i class="fas fa-paper-plane" aria-hidden="true"></i>
+          </button>
+        </form>
+      </div>
+    </div>
+
+    <div class="upload-section">
+      <div class="upload-title">
+        <i class="fas fa-file-pdf" aria-hidden="true"></i>
+        <span>Upload documents for context</span>
+      </div>
+      <div class="upload-controls">
+        <input type="file" id="pdf-upload" accept=".pdf,.txt,.doc,.docx,.ppt,.pptx" disabled aria-disabled="true" />
+        <button  type="button" class="upload-btn" id="upload-btn" disabled aria-disabled="true">Upload</button>
+      </div>
+      <div class="status-message" id="status-message" aria-live="polite" aria-atomic="true"></div>
+    </div>
+  </div>
+
+  <!-- External JS file -->
+  <script src="script.js"></script>
+</body>
+</html>

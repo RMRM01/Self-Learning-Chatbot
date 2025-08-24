@@ -1,0 +1,62 @@
+```json
+{
+  "nlu": {
+    "intents": [
+      {
+        "name": "ask_about_higher_studies",
+        "examples": [
+          "What about higher studies in this country?",
+          "Tell me about national higher studies.",
+          "What are the obligations regarding higher studies?",
+          "Higher studies in this country?",
+          "Can you tell me something about higher education?",
+          "What's the focus on higher studies?",
+          "Information on national higher studies please.",
+          "Higher studies and research?",
+          "Tell me more about higher studies and research.",
+          "I want to know about higher education and research.",
+          "What are the goals of higher studies?",
+          "Explain the importance of higher studies.",
+          "What is the role of higher studies in development?",
+          "Higher studies and modern knowledge?"
+        ]
+      }
+    ]
+  },
+  "domain": {
+    "responses": {
+      "utter_ask_about_higher_studies": [
+        {
+          "text": "National higher studies focus on keeping pace with global advancements.  The primary obligations are to enable modern knowledge, create opportunities for education and research, and contribute to the country's development."
+        }
+      ]
+    }
+  },
+  "stories": [
+    {
+      "story": "User asks about national higher studies",
+      "steps": [
+        {
+          "intent": "ask_about_higher_studies"
+        },
+        {
+          "action": "utter_ask_about_higher_studies"
+        }
+      ]
+    }
+  ],
+  "rules": [
+    {
+      "rule": "rule_ask_about_higher_studies",
+      "steps": [
+        {
+          "intent": "ask_about_higher_studies"
+        },
+        {
+          "action": "utter_ask_about_higher_studies"
+        }
+      ]
+    }
+  ]
+}
+```

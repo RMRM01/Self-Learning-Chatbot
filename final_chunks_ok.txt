@@ -1,0 +1,38 @@
+--- CHUNK 1 ---
+{'index': 1, 'chunk': 'How do you handle shipping costs and delivery options? Answer: Shipping costs depend on the product size, weight, destination, and chosen shipping method. We offer multiple delivery options including air freight, sea freight, and express courier services. Shipping charges are calculated at checkout or can be negotiated for bulk orders.'}
+--- CHUNK 2 ---
+{'index': 2, 'chunk': 'We provide tracking numbers to monitor your shipment.'}
+--- CHUNK 3 ---
+{'index': 3, 'chunk': 'What is the minimum order quantity (MOQ)? Answer: The MOQ varies by product and supplier. Typically, manufacturers specify a MOQ to optimize production costs.'}
+--- CHUNK 4 ---
+{'index': 4, 'chunk': 'You can contact the supplier for exact quantities and to discuss possible exceptions.'}
+--- CHUNK 5 ---
+{'index': 5, 'chunk': 'Can I get a sample of the product? Answer: Yes, most suppliers provide samples either free or for a nominal fee.'}
+--- CHUNK 6 ---
+{'index': 6, 'chunk': 'Samples help you evaluate quality before placing bulk orders. Sample shipping costs usually apply.'}
+--- CHUNK 7 ---
+{'index': 7, 'chunk': 'What payment methods do you accept? Answer: We support a variety of payment methods including bank wire transfer (T/T), PayPal, credit cards, and secure online payment platforms.'}
+--- CHUNK 8 ---
+{'index': 8, 'chunk': 'Payment terms are negotiated on a per-order basis with suppliers.'}
+--- CHUNK 9 ---
+{'index': 9, 'chunk': 'Where is your company located? Answer: Our registered headquarters and manufacturing facilities are located in [Location]. Supplier details and factory addresses are available on product pages or upon request.'}
+--- CHUNK 10 ---
+{'index': 10, 'chunk': 'Are you a manufacturer or a trading company? Answer: We are [a manufacturer/a trading company], and we ensure strict quality control processes and timely fulfillment for all our orders.'}
+--- CHUNK 11 ---
+{'index': 11, 'chunk': 'What is the lead time for production and delivery? Answer: Lead time depends on order size and production schedules.'}
+--- CHUNK 12 ---
+{'index': 12, 'chunk': 'Typically, it ranges from [X days/weeks].'}
+--- CHUNK 13 ---
+{'index': 13, 'chunk': 'Delivery times vary based on shipping method and destination.'}
+--- CHUNK 14 ---
+{'index': 14, 'chunk': 'How do you guarantee product quality? Answer: We implement rigorous quality control standards including inspection at multiple stages, certifications, and third-party audits to ensure products meet customer specifications.'}
+--- CHUNK 15 ---
+{'index': 15, 'chunk': 'Can you customize the product or packaging? Answer: Yes, customization is available for most products including design modifications, packaging options, and branding.'}
+--- CHUNK 16 ---
+{'index': 16, 'chunk': 'Please discuss your requirements with our sales team.'}
+--- CHUNK 17 ---
+{'index': 17, 'chunk': 'What is your return, refund, and dispute policy? Answer: We have a transparent return and refund policy in place.'}
+--- CHUNK 18 ---
+{'index': 18, 'chunk': 'If products do not meet agreed standards or arrive damaged, customers can file a dispute within [time frame].'}
+--- CHUNK 19 ---
+{'index': 19, 'chunk': 'We work to resolve issues promptly and ensure customer satisfaction.'}

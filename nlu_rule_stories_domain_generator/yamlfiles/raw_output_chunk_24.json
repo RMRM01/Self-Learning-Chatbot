@@ -1,0 +1,54 @@
+```json
+{
+  "nlu": {
+    "intents": [
+      {
+        "name": "ask_meaning_of_number_two",
+        "examples": [
+          "What does number 2 mean?",
+          "Explain the significance of the number 2.",
+          "Tell me about the number two.",
+          "What's special about the number 2?",
+          "Can you tell me something about number 2?",
+          "What is the meaning behind the number 2?"
+        ]
+      }
+    ]
+  },
+  "domain": {
+    "responses": {
+      "utter_ask_meaning_of_number_two": [
+        {
+          "text": "The number 2 is the second natural number and the smallest prime number. It represents duality, balance, and partnership.  It's often associated with concepts like yin and yang, good and evil, and light and dark."
+        }
+      ]
+    }
+  },
+  "stories": [
+    {
+      "story": "user_asks_about_number_two",
+      "steps": [
+        {
+          "intent": "ask_meaning_of_number_two"
+        },
+        {
+          "action": "utter_ask_meaning_of_number_two"
+        }
+      ]
+    }
+  ],
+  "rules": [
+    {
+      "rule": "rule_meaning_of_two",
+      "steps": [
+        {
+          "intent": "ask_meaning_of_number_two"
+        },
+        {
+          "action": "utter_ask_meaning_of_number_two"
+        }
+      ]
+    }
+  ]
+}
+```

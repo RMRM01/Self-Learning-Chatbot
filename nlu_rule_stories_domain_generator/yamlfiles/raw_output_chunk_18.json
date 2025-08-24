@@ -1,0 +1,61 @@
+```json
+{
+  "nlu": {
+    "intents": [
+      {
+        "name": "ask_about_issue_resolution",
+        "examples": [
+          "How do you handle issues?",
+          "What's your process for resolving problems?",
+          "How quickly do you fix things?",
+          "What is your issue resolution process?",
+          "How promptly do you address customer issues?",
+          "Do you resolve issues quickly?",
+          "How fast are you at resolving issues?",
+          "I have a problem, how can I get it resolved?",
+          "What's your policy on resolving issues?",
+          "I'm having an issue, what should I do?",
+          "How do you ensure customer satisfaction when resolving issues?",
+          "What's your approach to problem solving?",
+          "How long does it typically take to resolve an issue?"
+        ]
+      }
+    ]
+  },
+  "domain": {
+    "responses": {
+      "utter_ask_about_issue_resolution": [
+        {
+          "text": "We work to resolve issues promptly and ensure customer satisfaction."
+        }
+      ]
+    }
+  },
+  "stories": [
+    {
+      "story": "Resolving_Issue_Inquiry",
+      "steps": [
+        {
+          "intent": "ask_about_issue_resolution"
+        },
+        {
+          "action": "utter_ask_about_issue_resolution"
+        }
+      ]
+    }
+  ],
+  "rules": [
+    {
+      "rule": "rule_ask_about_issue_resolution",
+      "steps": [
+        {
+          "intent": "ask_about_issue_resolution"
+        },
+        {
+          "action": "utter_ask_about_issue_resolution"
+        }
+      ]
+    }
+  ]
+}
+```

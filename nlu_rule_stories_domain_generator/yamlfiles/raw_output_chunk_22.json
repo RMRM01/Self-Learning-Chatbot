@@ -1,0 +1,55 @@
+```json
+{
+  "nlu": {
+    "intents": [
+      {
+        "name": "define_iptsp",
+        "examples": [
+          "What is IPTSP?",
+          "What does IPTSP stand for?",
+          "Could you define IPTSP?",
+          "Explain IPTSP to me.",
+          "Tell me about IPTSP.",
+          "What's IPTSP?",
+          "Can you tell me the meaning of IPTSP?"
+        ]
+      }
+    ]
+  },
+  "domain": {
+    "responses": {
+      "utter_define_iptsp": [
+        {
+          "text": "IPTSP stands for IP Telephony Service Provider."
+        }
+      ]
+    }
+  },
+  "stories": [
+    {
+      "story": "user asks for IPTSP definition",
+      "steps": [
+        {
+          "intent": "define_iptsp"
+        },
+        {
+          "action": "utter_define_iptsp"
+        }
+      ]
+    }
+  ],
+  "rules": [
+    {
+      "rule": "define IPTSP",
+      "steps": [
+        {
+          "intent": "define_iptsp"
+        },
+        {
+          "action": "utter_define_iptsp"
+        }
+      ]
+    }
+  ]
+}
+```

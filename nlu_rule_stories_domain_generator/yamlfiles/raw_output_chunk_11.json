@@ -1,0 +1,62 @@
+```json
+{
+  "nlu": {
+    "intents": [
+      {
+        "name": "ask_duration",
+        "examples": [
+          "How long does it typically take?",
+          "What's the typical duration?",
+          "What is the usual timeframe?",
+          "How many days does it usually take?",
+          "How many weeks is it normally?",
+          "Typical time?",
+          "What's the typical time frame?",
+          "Average duration?",
+          "how long it takes?",
+          "how long does this take?",
+          "how much time does it need?",
+          "time duration?",
+          "how long?",
+          "the time"
+        ]
+      }
+    ]
+  },
+  "domain": {
+    "responses": {
+      "utter_ask_duration": [
+        {
+          "text": "Typically, it ranges from [X days/weeks].  Please provide more context for a more precise answer."
+        }
+      ]
+    }
+  },
+  "stories": [
+    {
+      "story": "ask_duration_story",
+      "steps": [
+        {
+          "intent": "ask_duration"
+        },
+        {
+          "action": "utter_ask_duration"
+        }
+      ]
+    }
+  ],
+  "rules": [
+    {
+      "rule": "rule_ask_duration",
+      "steps": [
+        {
+          "intent": "ask_duration"
+        },
+        {
+          "action": "utter_ask_duration"
+        }
+      ]
+    }
+  ]
+}
+```

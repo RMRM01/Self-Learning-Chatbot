@@ -1,0 +1,105 @@
+```json
+{
+  "nlu": {
+    "intents": [
+      {
+        "name": "report_damaged_product",
+        "examples": [
+          "My product arrived damaged.",
+          "The product I received is damaged.",
+          "Damaged product!",
+          "I got a damaged product.",
+          "My order was damaged in shipping.",
+          "The item I ordered is broken.",
+          "Product arrived broken.",
+          "Broken item received.",
+          "It's damaged.",
+          "This is damaged.",
+          "The product is not in good condition.",
+          "Product did not meet standards.",
+          "I received a faulty product.",
+          "The product is faulty."
+        ]
+      },
+      {
+        "name": "report_product_issue",
+        "examples": [
+          "The product doesn't meet the agreed standards.",
+          "Product quality is poor.",
+          "I'm not satisfied with the quality.",
+          "The product is substandard.",
+          "The product is defective.",
+          "Product is not as described.",
+          "It doesn't work properly.",
+          "Quality is bad.",
+          "Product is below standard.",
+          "Not up to standard.",
+          "I have a problem with my product."
+        ]
+      }
+    ]
+  },
+  "domain": {
+    "responses": {
+      "utter_report_damaged_product": [
+        {
+          "text": "We're sorry to hear your product arrived damaged. Please file a dispute within the specified timeframe to initiate a return or replacement."
+        }
+      ],
+      "utter_report_product_issue": [
+        {
+          "text": "We apologize that the product didn't meet your expectations or the agreed-upon standards. Please file a dispute within the specified timeframe so we can assist you."
+        }
+      ]
+    }
+  },
+  "stories": [
+    {
+      "story": "report damaged product story",
+      "steps": [
+        {
+          "intent": "report_damaged_product"
+        },
+        {
+          "action": "utter_report_damaged_product"
+        }
+      ]
+    },
+    {
+      "story": "report product issue story",
+      "steps": [
+        {
+          "intent": "report_product_issue"
+        },
+        {
+          "action": "utter_report_product_issue"
+        }
+      ]
+    }
+  ],
+  "rules": [
+    {
+      "rule": "rule_report_damaged_product",
+      "steps": [
+        {
+          "intent": "report_damaged_product"
+        },
+        {
+          "action": "utter_report_damaged_product"
+        }
+      ]
+    },
+    {
+      "rule": "rule_report_product_issue",
+      "steps": [
+        {
+          "intent": "report_product_issue"
+        },
+        {
+          "action": "utter_report_product_issue"
+        }
+      ]
+    }
+  ]
+}
+```

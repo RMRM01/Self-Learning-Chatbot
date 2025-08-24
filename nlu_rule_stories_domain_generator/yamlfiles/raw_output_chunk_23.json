@@ -1,0 +1,204 @@
+```json
+{
+  "nlu": {
+    "intents": [
+      {
+        "name": "ask_heritage_sites",
+        "examples": [
+          "What are some notable heritage sites?",
+          "Tell me about Pakistan's heritage.",
+          "What's Pakistan's historical legacy?",
+          "List some important historical places in Pakistan.",
+          "Give me information on Pakistan's heritage sites.",
+          "What are some significant heritage sites in Pakistan?"
+        ]
+      },
+      {
+        "name": "ask_national_symbols",
+        "examples": [
+          "What are Pakistan's national symbols?",
+          "Tell me about the national symbols of Pakistan.",
+          "What are the symbols that represent Pakistan?",
+          "Can you list Pakistan's national symbols?",
+          "What symbols represent Pakistan?"
+        ]
+      },
+      {
+        "name": "ask_mughal_architecture",
+        "examples": [
+          "Tell me about Mughal architecture in Pakistan.",
+          "What is the significance of Mughal architecture in Pakistan?",
+          "Describe Mughal architecture in Pakistan.",
+          "What are some examples of Mughal architecture in Pakistan?",
+          "Give me information on Mughal architecture in Pakistan."
+        ]
+      },
+      {
+        "name": "ask_sufi_traditions",
+        "examples": [
+          "What are Sufi traditions in Pakistan?",
+          "Tell me about Sufi traditions in Pakistan.",
+          "Describe Sufi traditions in Pakistan.",
+          "What is the importance of Sufi traditions in Pakistan?",
+          "Give me information on Sufi traditions in Pakistan.",
+          "What role do Sufi traditions play in Pakistani culture?"
+
+        ]
+      },
+      {
+        "name": "ask_indus_valley_civilization",
+        "examples": [
+          "Tell me about the Indus Valley Civilization.",
+          "What is the Indus Valley Civilization known for?",
+          "What is the significance of the Indus Valley Civilization in Pakistan?",
+          "Describe the Indus Valley Civilization sites in Pakistan.",
+          "Give me information about Mohenjo-daro and Harappa."
+        ]
+      }
+    ]
+  },
+  "domain": {
+    "responses": {
+      "utter_ask_heritage_sites": [
+        {
+          "text": "Notable heritage sites in Pakistan include those from the Indus Valley Civilization (Mohenjo-daro and Harappa), showcasing Mughal architecture, and reflecting Sufi traditions."
+        }
+      ],
+      "utter_ask_national_symbols": [
+        {
+          "text": "I do not have enough information about Pakistan's national symbols to answer your question."
+        }
+      ],
+      "utter_ask_mughal_architecture": [
+        {
+          "text": "Pakistan boasts a rich legacy of Mughal architecture, evident in various historical sites across the country."
+        }
+      ],
+      "utter_ask_sufi_traditions": [
+        {
+          "text": "Sufi traditions have significantly influenced Pakistani culture and spirituality."
+        }
+      ],
+      "utter_ask_indus_valley_civilization": [
+        {
+          "text": "The Indus Valley Civilization, with prominent sites like Mohenjo-daro and Harappa, is a significant part of Pakistan's historical heritage."
+        }
+      ]
+    }
+  },
+  "stories": [
+    {
+      "story": "Ask about heritage sites",
+      "steps": [
+        {
+          "intent": "ask_heritage_sites"
+        },
+        {
+          "action": "utter_ask_heritage_sites"
+        }
+      ]
+    },
+    {
+      "story": "Ask about national symbols",
+      "steps": [
+        {
+          "intent": "ask_national_symbols"
+        },
+        {
+          "action": "utter_ask_national_symbols"
+        }
+      ]
+    },
+    {
+      "story": "Ask about Mughal architecture",
+      "steps": [
+        {
+          "intent": "ask_mughal_architecture"
+        },
+        {
+          "action": "utter_ask_mughal_architecture"
+        }
+      ]
+    },
+    {
+      "story": "Ask about Sufi traditions",
+      "steps": [
+        {
+          "intent": "ask_sufi_traditions"
+        },
+        {
+          "action": "utter_ask_sufi_traditions"
+        }
+      ]
+    },
+    {
+      "story": "Ask about Indus Valley Civilization",
+      "steps": [
+        {
+          "intent": "ask_indus_valley_civilization"
+        },
+        {
+          "action": "utter_ask_indus_valley_civilization"
+        }
+      ]
+    }
+  ],
+  "rules": [
+    {
+      "rule": "Rule for heritage sites",
+      "steps": [
+        {
+          "intent": "ask_heritage_sites"
+        },
+        {
+          "action": "utter_ask_heritage_sites"
+        }
+      ]
+    },
+    {
+      "rule": "Rule for national symbols",
+      "steps": [
+        {
+          "intent": "ask_national_symbols"
+        },
+        {
+          "action": "utter_ask_national_symbols"
+        }
+      ]
+    },
+    {
+      "rule": "Rule for Mughal architecture",
+      "steps": [
+        {
+          "intent": "ask_mughal_architecture"
+        },
+        {
+          "action": "utter_ask_mughal_architecture"
+        }
+      ]
+    },
+    {
+      "rule": "Rule for Sufi traditions",
+      "steps": [
+        {
+          "intent": "ask_sufi_traditions"
+        },
+        {
+          "action": "utter_ask_sufi_traditions"
+        }
+      ]
+    },
+    {
+      "rule": "Rule for Indus Valley Civilization",
+      "steps": [
+        {
+          "intent": "ask_indus_valley_civilization"
+        },
+        {
+          "action": "utter_ask_indus_valley_civilization"
+        }
+      ]
+    }
+  ]
+}
+```

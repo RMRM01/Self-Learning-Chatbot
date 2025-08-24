@@ -1,0 +1,55 @@
+```json
+{
+  "nlu": {
+    "intents": [
+      {
+        "name": "ask_unified_communications",
+        "examples": [
+          "What is unified communications?",
+          "Tell me about unified communications.",
+          "Explain unified communications.",
+          "What are the benefits of unified communications?",
+          "What does unified communications mean?",
+          "Can you describe unified communications?",
+          "What is ADN Telecom's unified communications offering?"
+        ]
+      }
+    ]
+  },
+  "domain": {
+    "responses": {
+      "utter_ask_unified_communications": [
+        {
+          "text": "Unified Communications, as offered by ADN Telecom, integrates voice, video, messaging, and data into a single platform for businesses.  This allows for streamlined communication and collaboration."
+        }
+      ]
+    }
+  },
+  "stories": [
+    {
+      "story": "User asks about unified communications",
+      "steps": [
+        {
+          "intent": "ask_unified_communications"
+        },
+        {
+          "action": "utter_ask_unified_communications"
+        }
+      ]
+    }
+  ],
+  "rules": [
+    {
+      "rule": "Rule for unified communications question",
+      "steps": [
+        {
+          "intent": "ask_unified_communications"
+        },
+        {
+          "action": "utter_ask_unified_communications"
+        }
+      ]
+    }
+  ]
+}
+```

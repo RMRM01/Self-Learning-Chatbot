@@ -1,0 +1,62 @@
+```json
+{
+  "nlu": {
+    "intents": [
+      {
+        "name": "ask_customization",
+        "examples": [
+          "Can I customize the product?",
+          "Is product customization possible?",
+          "Do you offer product customization?",
+          "Can I get a customized product?",
+          "I need a customized product, is that okay?",
+          "Is customization an option?",
+          "Can you customize it?",
+          "Customisation available?",
+          "Can the product be customized?",
+          "Is it possible to customize the packaging?",
+          "Can I change the packaging?",
+          "Custom packaging?",
+          "I'd like to customize the design",
+          "Can I modify the design?"
+        ]
+      }
+    ]
+  },
+  "domain": {
+    "responses": {
+      "utter_ask_customization": [
+        {
+          "text": "Yes, customization is available for most products. This includes design modifications, packaging options, and branding."
+        }
+      ]
+    }
+  },
+  "stories": [
+    {
+      "story": "Ask about product customization",
+      "steps": [
+        {
+          "intent": "ask_customization"
+        },
+        {
+          "action": "utter_ask_customization"
+        }
+      ]
+    }
+  ],
+  "rules": [
+    {
+      "rule": "rule_ask_customization",
+      "steps": [
+        {
+          "intent": "ask_customization"
+        },
+        {
+          "action": "utter_ask_customization"
+        }
+      ]
+    }
+  ]
+}
+```

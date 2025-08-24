@@ -1,0 +1,62 @@
+```json
+{
+  "nlu": {
+    "intents": [
+      {
+        "name": "ask_about_bup",
+        "examples": [
+          "Tell me about Bangladesh University of Professionals",
+          "What is BUP?",
+          "Give me information on BUP",
+          "What do you know about Bangladesh University of Professionals?",
+          "Tell me something about Bangladesh University of Professionals",
+          "I want to know about BUP",
+          "BUP details please",
+          "Info on Bangladesh University of Professionals",
+          "Details about Bangladesh University of Professionals",
+          "What's BUP?",
+          "Can you tell me about BUP?",
+          "About BUP",
+          "Bangladesh University of Professionals info",
+          "Explain BUP"
+        ]
+      }
+    ]
+  },
+  "domain": {
+    "responses": {
+      "utter_ask_about_bup": [
+        {
+          "text": "Bangladesh University of Professionals (BUP) was established as the 31st public university in Bangladesh on June 5, 2008."
+        }
+      ]
+    }
+  },
+  "stories": [
+    {
+      "story": "Learn about BUP",
+      "steps": [
+        {
+          "intent": "ask_about_bup"
+        },
+        {
+          "action": "utter_ask_about_bup"
+        }
+      ]
+    }
+  ],
+  "rules": [
+    {
+      "rule": "rule_ask_about_bup",
+      "steps": [
+        {
+          "intent": "ask_about_bup"
+        },
+        {
+          "action": "utter_ask_about_bup"
+        }
+      ]
+    }
+  ]
+}
+```

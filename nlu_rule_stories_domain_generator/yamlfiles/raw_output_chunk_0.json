@@ -1,0 +1,61 @@
+```json
+{
+  "nlu": {
+    "intents": [
+      {
+        "name": "ask_national_bird",
+        "examples": [
+          "what is the national bird of bangladesh?",
+          "what's bangladesh's national bird?",
+          "tell me bangladesh national bird",
+          "Bangladesh er jatio pori kon?",
+          "বাংলাদেশের জাতীয় পাখি কি?",
+          "বাংলাদেশের জাতীয় পাখি কোনটা?",
+          "কি বাংলাদেশের জাতীয় পাখি?",
+          "জাতীয় পাখি বলো",
+          "জাতীয় পাখির নাম কি?",
+          "Bangladesh national bird?",
+          "what is the national bird of Bangladesh?",
+          "what's the national bird in Bangladesh?",
+          "tell me about Bangladesh's national bird."
+        ]
+      }
+    ]
+  },
+  "domain": {
+    "responses": {
+      "utter_ask_national_bird": [
+        {
+          "text": "The national bird of Bangladesh is the Doel."
+        }
+      ]
+    }
+  },
+  "stories": [
+    {
+      "story": "story_ask_national_bird",
+      "steps": [
+        {
+          "intent": "ask_national_bird"
+        },
+        {
+          "action": "utter_ask_national_bird"
+        }
+      ]
+    }
+  ],
+  "rules": [
+    {
+      "rule": "rule_ask_national_bird",
+      "steps": [
+        {
+          "intent": "ask_national_bird"
+        },
+        {
+          "action": "utter_ask_national_bird"
+        }
+      ]
+    }
+  ]
+}
+```

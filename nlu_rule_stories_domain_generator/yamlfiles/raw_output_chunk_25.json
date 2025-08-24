@@ -1,0 +1,92 @@
+```json
+{
+  "nlu": {
+    "intents": [
+      {
+        "name": "ask_cost_effectiveness",
+        "examples": [
+          "How cost-effective is ADN's IPTSP?",
+          "Does ADN's IPTSP reduce calling costs?",
+          "Is ADN's IPTSP cheaper than traditional calls?",
+          "How much can I save with ADN's IPTSP?",
+          "What are the cost benefits of ADN's IPTSP?",
+          "Explain the cost savings of ADN's IPTSP."
+        ]
+      },
+      {
+        "name": "ask_call_quality",
+        "examples": [
+          "What's the call quality like with ADN's IPTSP?",
+          "How clear are the calls with ADN's IPTSP?",
+          "Is the voice quality good on ADN's IPTSP?",
+          "Describe the quality of calls using ADN's IPTSP.",
+          "Is ADN's IPTSP better than traditional phones in terms of call quality?",
+          "Does ADN's IPTSP provide high-quality calls?"
+        ]
+      }
+    ]
+  },
+  "domain": {
+    "responses": {
+      "utter_ask_cost_effectiveness": [
+        {
+          "text": "ADN's IPTSP uses internet protocols to significantly reduce the cost of both international and local calls for businesses and individuals."
+        }
+      ],
+      "utter_ask_call_quality": [
+        {
+          "text": "ADN Telecom prioritizes clear, high-quality voice calls.  Their IPTSP service offers superior call quality when compared to traditional telephone systems."
+        }
+      ]
+    }
+  },
+  "stories": [
+    {
+      "story": "Cost effective calling",
+      "steps": [
+        {
+          "intent": "ask_cost_effectiveness"
+        },
+        {
+          "action": "utter_ask_cost_effectiveness"
+        }
+      ]
+    },
+    {
+      "story": "High quality calls",
+      "steps": [
+        {
+          "intent": "ask_call_quality"
+        },
+        {
+          "action": "utter_ask_call_quality"
+        }
+      ]
+    }
+  ],
+  "rules": [
+    {
+      "rule": "Rule for cost-effectiveness",
+      "steps": [
+        {
+          "intent": "ask_cost_effectiveness"
+        },
+        {
+          "action": "utter_ask_cost_effectiveness"
+        }
+      ]
+    },
+    {
+      "rule": "Rule for call quality",
+      "steps": [
+        {
+          "intent": "ask_call_quality"
+        },
+        {
+          "action": "utter_ask_call_quality"
+        }
+      ]
+    }
+  ]
+}
+```

@@ -1,0 +1,60 @@
+```json
+{
+  "nlu": {
+    "intents": [
+      {
+        "name": "ask_fathan_cgpa",
+        "examples": [
+          "What is Fathan's CGPA?",
+          "What's Fathan's CGPA?",
+          "Fathan CGPA?",
+          "Tell me Fathan's CGPA",
+          "Can you tell me Fathan's CGPA?",
+          "what is fathan cgpa?",
+          "wht is fathan cgpa?",
+          "what's fathan's cgpa please?",
+          "Could you tell me Fathan's CGPA?",
+          "What's the CGPA for Fathan?",
+          "fathans cgpa?",
+          "cgpa of fathan?"
+        ]
+      }
+    ]
+  },
+  "domain": {
+    "responses": {
+      "utter_ask_fathan_cgpa": [
+        {
+          "text": "Fathan's CGPA is 3.45."
+        }
+      ]
+    }
+  },
+  "stories": [
+    {
+      "story": "Ask Fathan's CGPA",
+      "steps": [
+        {
+          "intent": "ask_fathan_cgpa"
+        },
+        {
+          "action": "utter_ask_fathan_cgpa"
+        }
+      ]
+    }
+  ],
+  "rules": [
+    {
+      "rule": "Rule for asking Fathan's CGPA",
+      "steps": [
+        {
+          "intent": "ask_fathan_cgpa"
+        },
+        {
+          "action": "utter_ask_fathan_cgpa"
+        }
+      ]
+    }
+  ]
+}
+```

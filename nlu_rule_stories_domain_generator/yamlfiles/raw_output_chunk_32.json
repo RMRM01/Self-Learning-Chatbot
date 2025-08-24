@@ -1,0 +1,55 @@
+```json
+{
+  "nlu": {
+    "intents": [
+      {
+        "name": "ask_iptp_users",
+        "examples": [
+          "Who uses IPTSP?",
+          "Who are the users of IPTSP?",
+          "Tell me about the users of IPTSP.",
+          "What kind of people use IPTSP?",
+          "Who is IPTSP for?",
+          "Explain the target audience for IPTSP.",
+          "Can you describe the user base of IPTSP?"
+        ]
+      }
+    ]
+  },
+  "domain": {
+    "responses": {
+      "utter_ask_iptp_users": [
+        {
+          "text": "I'm sorry, but this document only contains the question 'Who Uses IPTSP?' and does not provide any information about who uses IPTSP.  More context is needed to answer your question."
+        }
+      ]
+    }
+  },
+  "stories": [
+    {
+      "story": "user asks who uses iptp",
+      "steps": [
+        {
+          "intent": "ask_iptp_users"
+        },
+        {
+          "action": "utter_ask_iptp_users"
+        }
+      ]
+    }
+  ],
+  "rules": [
+    {
+      "rule": "rule for asking who uses iptp",
+      "steps": [
+        {
+          "intent": "ask_iptp_users"
+        },
+        {
+          "action": "utter_ask_iptp_users"
+        }
+      ]
+    }
+  ]
+}
+```

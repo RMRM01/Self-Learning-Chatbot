@@ -1,0 +1,61 @@
+```json
+{
+  "nlu": {
+    "intents": [
+      {
+        "name": "ask_university_focus",
+        "examples": [
+          "What is the university's focus?",
+          "What areas does the university specialize in?",
+          "What fields of study does the university emphasize?",
+          "What's the university's main area of expertise?",
+          "In what fields does this university excel?",
+          "What are the university's key areas of research?",
+          "What subjects does this university focus on?",
+          "Can you tell me about the university's specialization?",
+          "What's the university's area of concentration?",
+          "What is the university known for?",
+          "What are they focusing on at the university?",
+          "University's key focus?",
+          "Tell me about university's specialisation"
+        ]
+      }
+    ]
+  },
+  "domain": {
+    "responses": {
+      "utter_ask_university_focus": [
+        {
+          "text": "The youngest university focuses on furthering knowledge in national security, technology, and modern science to develop the country's human resources."
+        }
+      ]
+    }
+  },
+  "stories": [
+    {
+      "story": "user asks about university focus",
+      "steps": [
+        {
+          "intent": "ask_university_focus"
+        },
+        {
+          "action": "utter_ask_university_focus"
+        }
+      ]
+    }
+  ],
+  "rules": [
+    {
+      "rule": "rule for university focus",
+      "steps": [
+        {
+          "intent": "ask_university_focus"
+        },
+        {
+          "action": "utter_ask_university_focus"
+        }
+      ]
+    }
+  ]
+}
+```

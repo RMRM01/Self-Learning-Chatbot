@@ -1,0 +1,97 @@
+```json
+{
+  "nlu": {
+    "intents": [
+      {
+        "name": "ask_bup_motto",
+        "examples": [
+          "What is the motto of BUP?",
+          "Tell me BUP's motto",
+          "What's BUP's motto?",
+          "BUP motto?",
+          "Can you tell me the motto of BUP?",
+          "what is bup motto?",
+          "bup motto please",
+          "motto of bangladesh university of professions?",
+          "wht is the moto of BUP?",
+          "Tell me about BUP's motto.",
+          "What's the motto for BUP?",
+          "Could you share BUP's motto with me?"
+        ]
+      },
+      {
+        "name": "ask_bup_type",
+        "examples": [
+          "What type of university is BUP?",
+          "Is BUP a public or private university?",
+          "What kind of university is BUP?",
+          "Tell me about BUP's type.",
+          "Public or private, BUP?",
+          "BUP is public or private?",
+          "what type of university is bup?",
+          "Is BUP a government university?",
+          "What kind of institution is BUP?",
+          "BUP university type?"
+        ]
+      }
+    ]
+  },
+  "domain": {
+    "responses": {
+      "utter_ask_bup_motto": [
+        {
+          "text": "The motto of BUP is \"EXCELLENCE THROUGH KNOWLEDGE\"."
+        }
+      ],
+      "utter_ask_bup_type": [
+        {
+          "text": "BUP is a unique public university run by the armed forces."
+        }
+      ]
+    }
+  },
+  "stories": [
+    {
+      "story": "user asks about BUP motto and type",
+      "steps": [
+        {
+          "intent": "ask_bup_motto"
+        },
+        {
+          "action": "utter_ask_bup_motto"
+        },
+        {
+          "intent": "ask_bup_type"
+        },
+        {
+          "action": "utter_ask_bup_type"
+        }
+      ]
+    }
+  ],
+  "rules": [
+    {
+      "rule": "respond to BUP motto question",
+      "steps": [
+        {
+          "intent": "ask_bup_motto"
+        },
+        {
+          "action": "utter_ask_bup_motto"
+        }
+      ]
+    },
+    {
+      "rule": "respond to BUP type question",
+      "steps": [
+        {
+          "intent": "ask_bup_type"
+        },
+        {
+          "action": "utter_ask_bup_type"
+        }
+      ]
+    }
+  ]
+}
+```

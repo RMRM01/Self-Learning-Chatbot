@@ -1,0 +1,62 @@
+```json
+{
+  "nlu": {
+    "intents": [
+      {
+        "name": "ask_payment_terms",
+        "examples": [
+          "What are the payment terms?",
+          "How do you handle payments?",
+          "What's your payment policy?",
+          "Can you tell me about payment?",
+          "Payment terms?",
+          "How are payments made?",
+          "Explain your payment process.",
+          "What are the payment options?",
+          "Your payment terms please.",
+          "Tell me about payment terms.",
+          "Payment terms please?",
+          "How's the payment work?",
+          "What's the payment method?",
+          "Payment process?"
+        ]
+      }
+    ]
+  },
+  "domain": {
+    "responses": {
+      "utter_ask_payment_terms": [
+        {
+          "text": "Payment terms are negotiated on a per-order basis with suppliers."
+        }
+      ]
+    }
+  },
+  "stories": [
+    {
+      "story": "Negotiate payment terms",
+      "steps": [
+        {
+          "intent": "ask_payment_terms"
+        },
+        {
+          "action": "utter_ask_payment_terms"
+        }
+      ]
+    }
+  ],
+  "rules": [
+    {
+      "rule": "rule_payment_terms",
+      "steps": [
+        {
+          "intent": "ask_payment_terms"
+        },
+        {
+          "action": "utter_ask_payment_terms"
+        }
+      ]
+    }
+  ]
+}
+```

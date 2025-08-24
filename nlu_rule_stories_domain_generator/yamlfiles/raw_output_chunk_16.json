@@ -1,0 +1,63 @@
+```json
+{
+  "nlu": {
+    "intents": [
+      {
+        "name": "ask_return_refund_policy",
+        "examples": [
+          "What is your return policy?",
+          "What's your refund policy?",
+          "I need to know about returns and refunds.",
+          "Can I get a refund?",
+          "Your return policy?",
+          "How do I return something?",
+          "What is your return and refund policy?",
+          "Tell me about your refund process.",
+          "I want to return an item, what's the policy?",
+          "Return policy please.",
+          "Refunds?",
+          "wat is the return policy?",
+          "how do i get a refund?",
+          "return and refund?",
+          "i want to return an item"
+        ]
+      }
+    ]
+  },
+  "domain": {
+    "responses": {
+      "utter_ask_return_refund_policy": [
+        {
+          "text": "We have a transparent return and refund policy in place.  Please contact our customer service for details on how to initiate a return or request a refund."
+        }
+      ]
+    }
+  },
+  "stories": [
+    {
+      "story": "Returning an item",
+      "steps": [
+        {
+          "intent": "ask_return_refund_policy"
+        },
+        {
+          "action": "utter_ask_return_refund_policy"
+        }
+      ]
+    }
+  ],
+  "rules": [
+    {
+      "rule": "return_refund_policy_rule",
+      "steps": [
+        {
+          "intent": "ask_return_refund_policy"
+        },
+        {
+          "action": "utter_ask_return_refund_policy"
+        }
+      ]
+    }
+  ]
+}
+```

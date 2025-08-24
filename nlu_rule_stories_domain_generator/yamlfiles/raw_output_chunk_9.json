@@ -1,0 +1,62 @@
+```json
+{
+  "nlu": {
+    "intents": [
+      {
+        "name": "ask_manufacturer_or_trader",
+        "examples": [
+          "Are you a manufacturer or a trading company?",
+          "Are you guys a manufacturer or trader?",
+          "Manufacturer or trading company?",
+          "R u a manufacturer or a trading company?",
+          "Are you both a manufacturer and a trading company?",
+          "What kind of company are you?",
+          "What type of business are you in?",
+          "Are you a producer or a reseller?",
+          "Do you manufacture or trade?",
+          "You make the products or just sell them?",
+          "So you make your products yourselves?",
+          "Is this a manufacturing company?",
+          "is this a trading company?",
+          "Are you a factory?"
+        ]
+      }
+    ]
+  },
+  "domain": {
+    "responses": {
+      "utter_ask_manufacturer_or_trader": [
+        {
+          "text": "We are a manufacturer, and we maintain strict quality control processes and timely order fulfillment."
+        }
+      ]
+    }
+  },
+  "stories": [
+    {
+      "story": "Ask about company type",
+      "steps": [
+        {
+          "intent": "ask_manufacturer_or_trader"
+        },
+        {
+          "action": "utter_ask_manufacturer_or_trader"
+        }
+      ]
+    }
+  ],
+  "rules": [
+    {
+      "rule": "Rule for company type inquiry",
+      "steps": [
+        {
+          "intent": "ask_manufacturer_or_trader"
+        },
+        {
+          "action": "utter_ask_manufacturer_or_trader"
+        }
+      ]
+    }
+  ]
+}
+```

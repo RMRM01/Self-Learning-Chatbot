@@ -1,0 +1,54 @@
+```json
+{
+  "nlu": {
+    "intents": [
+      {
+        "name": "ask_independence_date",
+        "examples": [
+          "When did Bangladesh gain independence?",
+          "What's Bangladesh's independence day?",
+          "When was Bangladesh independent?",
+          "What date did Bangladesh become independent?",
+          "Can I know the independence day of Bangladesh?",
+          "Tell me the independence date of Bangladesh."
+        ]
+      }
+    ]
+  },
+  "domain": {
+    "responses": {
+      "utter_ask_independence_date": [
+        {
+          "text": "Bangladesh gained independence on August 14, 1947, from British India."
+        }
+      ]
+    }
+  },
+  "stories": [
+    {
+      "story": "Getting Independence Date",
+      "steps": [
+        {
+          "intent": "ask_independence_date"
+        },
+        {
+          "action": "utter_ask_independence_date"
+        }
+      ]
+    }
+  ],
+  "rules": [
+    {
+      "rule": "Rule for Independence Date",
+      "steps": [
+        {
+          "intent": "ask_independence_date"
+        },
+        {
+          "action": "utter_ask_independence_date"
+        }
+      ]
+    }
+  ]
+}
+```

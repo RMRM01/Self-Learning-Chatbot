@@ -1,0 +1,61 @@
+```json
+{
+  "nlu": {
+    "intents": [
+      {
+        "name": "ask_delivery_time",
+        "examples": [
+          "What's the delivery time?",
+          "How long does delivery take?",
+          "What is the shipping time?",
+          "How long will it take to arrive?",
+          "Delivery time?",
+          "When will I receive my order?",
+          "What's the estimated delivery time?",
+          "How long is shipping?",
+          "Wht is the delivery time?",
+          "How long for delivery?",
+          "What's the timeframe for delivery?",
+          "When can I expect my order?",
+          "I want to know the delivery time."
+        ]
+      }
+    ]
+  },
+  "domain": {
+    "responses": {
+      "utter_ask_delivery_time": [
+        {
+          "text": "Delivery times vary based on shipping method and destination."
+        }
+      ]
+    }
+  },
+  "stories": [
+    {
+      "story": "Ask about delivery time",
+      "steps": [
+        {
+          "intent": "ask_delivery_time"
+        },
+        {
+          "action": "utter_ask_delivery_time"
+        }
+      ]
+    }
+  ],
+  "rules": [
+    {
+      "rule": "Delivery time inquiry",
+      "steps": [
+        {
+          "intent": "ask_delivery_time"
+        },
+        {
+          "action": "utter_ask_delivery_time"
+        }
+      ]
+    }
+  ]
+}
+```

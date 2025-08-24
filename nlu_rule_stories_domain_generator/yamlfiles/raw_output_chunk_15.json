@@ -1,0 +1,61 @@
+```json
+{
+  "nlu": {
+    "intents": [
+      {
+        "name": "ask_sales_team",
+        "examples": [
+          "Please discuss my requirements with your sales team.",
+          "I need to talk to your sales team about my needs.",
+          "Can I speak to someone in sales?",
+          "I'd like to discuss my requirements with the sales team.",
+          "Connect me with your sales department.",
+          "Get me in touch with sales.",
+          "Sales team please.",
+          "I want to talk to sales.",
+          "How do I contact your sales team?",
+          "I need to reach out to your sales team.",
+          "Could you put me in touch with your sales representatives?",
+          "I'm looking to speak with your sales people.",
+          "Your sales team, please."
+        ]
+      }
+    ]
+  },
+  "domain": {
+    "responses": {
+      "utter_ask_sales_team": [
+        {
+          "text": "Please provide your contact information and requirements, and we'll connect you with our sales team shortly."
+        }
+      ]
+    }
+  },
+  "stories": [
+    {
+      "story": "Discuss Requirements with Sales Team",
+      "steps": [
+        {
+          "intent": "ask_sales_team"
+        },
+        {
+          "action": "utter_ask_sales_team"
+        }
+      ]
+    }
+  ],
+  "rules": [
+    {
+      "rule": "Direct Sales Team Inquiry",
+      "steps": [
+        {
+          "intent": "ask_sales_team"
+        },
+        {
+          "action": "utter_ask_sales_team"
+        }
+      ]
+    }
+  ]
+}
+```

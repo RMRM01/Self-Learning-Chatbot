@@ -1,0 +1,54 @@
+```json
+{
+  "nlu": {
+    "intents": [
+      {
+        "name": "ask_video_conferencing",
+        "examples": [
+          "What video conferencing solutions do you offer?",
+          "Tell me about your video conferencing options.",
+          "Do you have high-definition video conferencing?",
+          "I need information on your video conferencing services.",
+          "What are your video conferencing capabilities?",
+          "Explain your video conferencing integration with IPTSP."
+        ]
+      }
+    ]
+  },
+  "domain": {
+    "responses": {
+      "utter_ask_video_conferencing": [
+        {
+          "text": "We offer high-definition video conferencing solutions integrated into our IPTSP services.  Please contact us for more details and pricing."
+        }
+      ]
+    }
+  },
+  "stories": [
+    {
+      "story": "User asks about video conferencing",
+      "steps": [
+        {
+          "intent": "ask_video_conferencing"
+        },
+        {
+          "action": "utter_ask_video_conferencing"
+        }
+      ]
+    }
+  ],
+  "rules": [
+    {
+      "rule": "Rule for video conferencing inquiry",
+      "steps": [
+        {
+          "intent": "ask_video_conferencing"
+        },
+        {
+          "action": "utter_ask_video_conferencing"
+        }
+      ]
+    }
+  ]
+}
+```

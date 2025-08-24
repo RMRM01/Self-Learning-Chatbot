@@ -1,0 +1,54 @@
+```json
+{
+  "nlu": {
+    "intents": [
+      {
+        "name": "ask_ipt_services",
+        "examples": [
+          "What services does IPTSP offer?",
+          "What are the common services provided by IPTSP?",
+          "Can you tell me about IPTSP's services?",
+          "What services can I expect from IPTSP?",
+          "I'm interested in the services offered by IPTSP.",
+          "IPTSP services?"
+        ]
+      }
+    ]
+  },
+  "domain": {
+    "responses": {
+      "utter_ask_ipt_services": [
+        {
+          "text": "I'm sorry, but the provided document only mentions that IPTSP offers common services.  More details about the specific services are not available."
+        }
+      ]
+    }
+  },
+  "stories": [
+    {
+      "story": "ask_ipt_services_story",
+      "steps": [
+        {
+          "intent": "ask_ipt_services"
+        },
+        {
+          "action": "utter_ask_ipt_services"
+        }
+      ]
+    }
+  ],
+  "rules": [
+    {
+      "rule": "ask_ipt_services_rule",
+      "steps": [
+        {
+          "intent": "ask_ipt_services"
+        },
+        {
+          "action": "utter_ask_ipt_services"
+        }
+      ]
+    }
+  ]
+}
+```
